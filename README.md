@@ -23,9 +23,8 @@ A first-person puzzle prototype built in Unreal Engine 5 featuring a time-state 
 Level Walkthrough
 1. Pick up the item: Walk up to the interactive item and press `E` to lift it in front of the camera.
 2. Inspect & adjust time state: Hold `LMB` and move the mouse to rotate the object. Press `Q` or `R` to shift its time state (`Old` / `Present` / `New`) so it matches the puzzle's requirement.
-3. Store in inventory: Press `E` again to stow the item in your inventory.
-4. Trigger the puzzle: Approach the blue block until the interaction prompt appears, then press `F` to open the inventory in puzzle mode.
-5. Solve the puzzle: Click the required item (in the correct time state) in the inventory. Once verified, the blocking elements will smoothly slide apart to open the way.
+3. Trigger the puzzle: Approach the blue block until the interaction prompt appears, then press `F` to open the inventory in puzzle mode.
+4. Solve the puzzle: Click the required item (in the correct time state - restored) in the inventory. Once verified, the blocking elements will smoothly slide apart to open the way.
 
  Controls
 - `WASD` – Move
