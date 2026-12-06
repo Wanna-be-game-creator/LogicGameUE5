@@ -30,7 +30,7 @@ Data-Driven Slots: Each WBP_InventorySlot widget pulls its icon from the ItemIco
 
 Dual-Mode Click Handling: Based on the IsPuzzleMode flag, clicking a slot either equips the item back into the player's hands (EquipFromInventory) or submits it for validation to the active puzzle (ValidateItem).
 
-Solved Technical Challenges
+`Solved Technical Challenges`
 
 Input Lock Counter Stacking: Repeatedly opening the inventory, equipping an item, and stowing it back caused permanent movement and camera lockouts because Set Ignore Move/Look Input behaves as an internal stack counter in UE5 rather than a simple boolean toggle. Resolved by unifying UI closing logic into CloseInventory and replacing manual unlocks with Reset Ignore Input Flags.
 
@@ -44,9 +44,7 @@ UI Hover & Focus Handling: Fixed On Hovered description events (UpdateDescriptio
 
 Pick up the item: Walk up to the interactive item and press E to lift it in front of the camera.
 
-Inspect & adjust time state: Hold LMB and move the mouse to rotate the object. Press Q or R to shift its time state (Old / Present / New) so it matches the puzzle's requirement.
-
-Store in inventory: Press E again to stow the item in your inventory.
+Inspect & adjust time state (restore): Hold LMB and move the mouse to rotate the object. Press Q or R to shift its time state (Old / Present / New) so it matches the puzzle's requirement.
 
 Trigger the puzzle: Approach the blue block until the interaction prompt appears, then press F to open the inventory in puzzle mode.
 
