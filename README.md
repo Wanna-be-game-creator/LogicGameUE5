@@ -4,7 +4,7 @@ A first-person puzzle prototype built in Unreal Engine 5 featuring a time-state 
 
 `Engine`: Unreal Engine 5.x (Blueprints)
 
-`Playable Build`: Download Windows Build (.zip) from Releases
+`Playable Build`: Download Windows Build (.rar) from Releases
 
 Key Systems
 
