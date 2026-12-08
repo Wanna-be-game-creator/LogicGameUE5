@@ -4,6 +4,8 @@ A first-person puzzle prototype built in Unreal Engine 5 featuring a time-state 
 
 `Engine`: Unreal Engine 5.x (Blueprints)
 
+`Blueprints`: some of BP used in project shared in interactive graph https://blueprintue.com/profile/gamedesigner/
+
 `Playable Build`: Download Windows Build (.rar) from Releases
 (Packaged in Shipping configuration with compressed cooked .pak files and stripped debug symbols).
 
